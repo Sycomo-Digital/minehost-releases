@@ -60,7 +60,7 @@ document.addEventListener('keydown', (e) => {
   const current = OS === 'linux' ? 'appimage' : OS === 'android' ? 'android' : OS === 'mac' ? 'mac' : 'windows'
   for (const link of document.querySelectorAll(`[data-os-link="${current}"]`)) link.setAttribute('data-current', '')
   try {
-    const res = await fetch('https://api.github.com/repos/shadyMUI/minehost-releases/releases/latest', {
+    const res = await fetch('https://api.github.com/repos/Sycomo-Digital/minehost-releases/releases/latest', {
       headers: { Accept: 'application/vnd.github+json' }
     })
     if (!res.ok) throw new Error(String(res.status))
